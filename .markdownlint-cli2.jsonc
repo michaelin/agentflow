@@ -1,0 +1,12 @@
+{
+  "ignores": [".agents/skills/grilling/**", ".agents/skills/herdr/**", ".claude/skills/**"],
+  "config": {
+    "no-duplicate-heading": false,
+    "no-multiple-blanks": false,
+    "line-length": {
+        "line_length": 120,
+        "code_blocks": false,
+        "tables": false
+    }
+  }
+}
